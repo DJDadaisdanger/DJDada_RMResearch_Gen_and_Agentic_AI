@@ -1,3 +1,3 @@
-# Electives & Tasks
+ï»¿# Generative and Agentic AI Elective
 
-- **Generative & Agentic AI — Task 1:** Open [gen-ai/task_1](./gen-ai/task_1/) ([Theory & Notes](./gen-ai/task_1/README.md), [Minimal Script](./gen-ai/task_1/main.py))
+- **Task 1:** Open [task_1](./task_1/) ([Notes](./task_1/README.md), [Minimal Script](./task_1/main.py))
