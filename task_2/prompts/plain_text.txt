@@ -1,0 +1,5 @@
+Reply with one short plain sentence. Do not output JSON, braces, or code blocks.
+
+=== USER ===
+Summarize in one sentence:
+{input}

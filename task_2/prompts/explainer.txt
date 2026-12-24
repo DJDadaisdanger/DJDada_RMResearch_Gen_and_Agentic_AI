@@ -1,0 +1,5 @@
+Explain the topic in plain English. Return ONLY a valid JSON object with no markdown fences or extra text. Required keys: concept (non-empty str), summary (non-empty str), key_points (non-empty list of str).
+
+=== USER ===
+Explain this for a first-year engineering student:
+{input}

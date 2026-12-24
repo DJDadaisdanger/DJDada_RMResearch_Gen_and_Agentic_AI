@@ -1,0 +1,5 @@
+Create one concise revision flashcard. Return ONLY a valid JSON object with no markdown fences or extra text. Required keys: term (non-empty str), definition (non-empty str), example (non-empty str).
+
+=== USER ===
+Make a flashcard for:
+{input}
