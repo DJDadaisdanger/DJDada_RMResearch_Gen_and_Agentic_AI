@@ -1,0 +1,3 @@
+Photosynthesis converts light energy into chemical energy inside plant chloroplasts.
+Thylakoid membranes drive light-dependent reactions that produce ATP and NADPH, while the Calvin cycle fixes carbon into sugars.
+Light intensity, carbon dioxide concentration, and temperature all cap the overall reaction rate.

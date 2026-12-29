@@ -16,6 +16,10 @@ _SCHEMAS = {
         "mime": None,
         "schema": {"concept": str, "summary": str},
     },
+    "rag_qa": {
+        "mime": "application/json",
+        "schema": {"answer": str, "grounded_on_context": bool, "citations": list},
+    },
 }
 
 

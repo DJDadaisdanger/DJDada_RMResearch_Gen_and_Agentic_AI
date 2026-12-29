@@ -1,0 +1,3 @@
+TCP provides connection-oriented delivery with sequence numbers, acknowledgments, and retransmissions for lossless transfers.
+UDP omits connection setup and retransmission overhead, prioritizing low latency for live media and telemetry.
+Packet loss affects throughput differently depending on congestion control and buffer sizing.

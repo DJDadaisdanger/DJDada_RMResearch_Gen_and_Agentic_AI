@@ -1,0 +1,3 @@
+Apollo 11 landed the Lunar Module Eagle on Mare Tranquillitatis in July 1969 while the Command Module remained in lunar orbit.
+Mission telemetry and voice links relied on S-band radio relays and ground tracking stations.
+Return samples required reentry heat shielding and splashdown recovery in the Pacific Ocean.
